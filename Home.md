@@ -17,6 +17,8 @@ Faf du Plessis – The captain and a solid opening batsman who can anchor the in
 Glenn Maxwell – Known for his explosive batting, he can change the momentum of the game.
 Mohammed Siraj – RCB’s pace spearhead, capable of breaking crucial partnerships.
 With so many star players on both sides, fans can expect a thrilling contest from start to finish.
+
+
 Match Prediction and Possible Outcomes
 Both teams have their strengths and weaknesses, but one thing is certain—this will be a high-scoring and entertaining match. [Reddy Anna Book](https://thereddyannabook.in/login/)  predicts a close game, where the team handling pressure better will come out on top.
 If KKR’s top order fires and their bowlers execute their plans, they have a strong chance of winning.
